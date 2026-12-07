@@ -137,8 +137,8 @@ function HomepageHeader() {
           <div className={styles.heroRight}>
             <BrowserOnly fallback={<div className={styles.characterPlaceholder} />}>
               {() => {
-                const InteractiveCharacter = require('@site/src/components/InteractiveCharacter').default;
-                return <InteractiveCharacter />;
+                const HeroCharacter = require('@site/src/components/HeroCharacter').default;
+                return <HeroCharacter variant="cat" />;
               }}
             </BrowserOnly>
           </div>
